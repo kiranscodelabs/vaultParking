@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  /* Logic: We map Tailwind names to CSS variables */
+  --color-primary: var(--brand-color, #facc15); /* Default Yellow */
+  --color-surface: var(--bg-surface, #ffffff);
+  --color-text-main: var(--text-color, #000000);
+}

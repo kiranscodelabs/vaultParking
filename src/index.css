@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  /* Logic: Map theme variables to Tailwind names */
+  --color-brand: var(--primary-color, #facc15);      /* Default: Yellow */
+  --color-brand-hover: var(--primary-hover, #eab308);
+  --color-bg-main: var(--bg-color, #f9fafb);        /* Default: Gray 50 */
+  --color-surface: var(--surface-color, #ffffff);   /* Default: White */
+  --color-text-base: var(--text-color, #000000);
+}
+
+/* Base resets to use our variables */
+body {
+  background-color: var(--bg-color, #f9fafb);
+  color: var(--text-color, #000000);
+}
